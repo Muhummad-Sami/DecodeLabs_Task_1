@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up - Aqua</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            aqua: '#0f67d9',
+            skysoft: '#eff6ff',
+            slateglass: 'rgba(255,255,255,0.85)',
+            shadowsoft: 'rgba(15,23,42,0.08)'
+          },
+          boxShadow: {
+            glow: '0 35px 120px rgba(15,23,42,0.08)',
+            panel: '0 24px 80px rgba(15,23,42,0.08)'
+          },
+          borderRadius: {
+            '4xl': '2rem'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Inter', sans-serif; background: linear-gradient(180deg, #f8fbff 0%, #eef5ff 100%); color: #0f172a; }
+    .hero-ring { box-shadow: 0 0 0 70px rgba(56, 189, 248, 0.08); }
+    .spotlight { background: radial-gradient(circle at top left, rgba(59, 130, 246, 0.22), transparent 45%), radial-gradient(circle at bottom right, rgba(14, 165, 233, 0.18), transparent 35%); }
+    .glass-panel { background: rgba(255,255,255,0.78); backdrop-filter: blur(20px); border: 1px solid rgba(148,163,184,0.18); }
+    .floating-dot::before { content: ''; position: absolute; inset: 0; border-radius: 9999px; background: radial-gradient(circle, rgba(59,130,246,0.25), transparent 55%); filter: blur(10px); opacity: 0.9; }
+  </style>
+</head>
+<body class="min-h-screen overflow-x-hidden">
+  <!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/95 backdrop-blur-xl border-b border-slate-200/80 shadow-sm">
+  <div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-6 md:px-8">
+    <a href="index.html" class="flex items-center gap-3 text-slate-950 transition hover:opacity-90">
+      <div class="flex h-10 w-10 items-center justify-center rounded-2xl bg-sky-500 text-white shadow-lg shadow-sky-200/50">A</div>
+      <span class="text-xl font-semibold tracking-tight">Aqua</span>
+    </a>
+    <div class="hidden items-center gap-8 text-sm font-medium text-slate-600 md:flex">
+      <a href="index.html" class="transition hover:text-sky-600">Home</a>
+      <a href="landing.html" class="transition hover:text-sky-600">Daily Goals</a>
+      <a href="tracker.html" class="transition hover:text-sky-600">Tracker</a>
+      <a href="setting.html" class="transition hover:text-sky-600">Settings</a>
+    </div>
+    <div class="flex items-center gap-3">
+      <a href="login.html" class="rounded-full border border-slate-300 px-4 py-2 text-sm text-slate-700 transition hover:border-sky-400 hover:text-sky-600">Log In</a>
+      <a href="signup.html" class="rounded-full bg-sky-600 px-5 py-2 text-sm font-semibold text-white shadow-lg shadow-sky-500/20 transition hover:bg-sky-700">Sign Up</a>
+    </div>
+  </div>
+</nav>
+
+<main class="relative pt-24 pb-20">
+  <div class="absolute left-0 top-20 h-56 w-56 rounded-full bg-sky-300/40 blur-3xl"></div>
+  <div class="absolute right-0 top-36 h-72 w-72 rounded-full bg-cyan-300/25 blur-3xl"></div>
+  <section class="mx-auto max-w-7xl px-6 md:px-8">
+    <div class="grid gap-10 lg:grid-cols-[1.3fr_0.9fr] items-center">
+      <div class="space-y-8">
+        <div class="inline-flex items-center gap-3 rounded-full bg-skysoft px-4 py-2 text-sm font-semibold text-sky-700 shadow-sm shadow-sky-200/70">
+          <span class="h-2.5 w-2.5 rounded-full bg-sky-500"></span> Create your Aqua account
+        </div>
+        <div class="space-y-5">
+          <p class="text-sm uppercase tracking-[0.28em] text-sky-600">Aqua onboarding</p>
+          <h1 class="max-w-xl text-5xl font-semibold tracking-tight text-slate-950 sm:text-6xl">Start tracking water faster than ever.</h1>
+          <p class="max-w-xl text-lg leading-8 text-slate-600">Sign up with a clean, modern experience and unlock hydration plans, reminders, and progress streaks.</p>
+        </div>
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div class="rounded-4xl border border-slate-200 bg-white p-6 shadow-panel transition duration-300 ease-out hover:-translate-y-1 hover:border-sky-300 hover:shadow-lg hover:shadow-sky-100">
+            <h2 class="text-lg font-semibold text-slate-900">Smart routines</h2>
+            <p class="mt-3 text-sm text-slate-600">Set up personalized hydration goals right from the start.</p>
+          </div>
+          <div class="rounded-4xl border border-slate-200 bg-white p-6 shadow-panel transition duration-300 ease-out hover:-translate-y-1 hover:border-sky-300 hover:shadow-lg hover:shadow-sky-100">
+            <h2 class="text-lg font-semibold text-slate-900">Instant sync</h2>
+            <p class="mt-3 text-sm text-slate-600">Get your profile, reminders, and progress synced across every session.</p>
+          </div>
+        </div>
+      </div>
+      <div class="relative overflow-hidden rounded-[2rem] border border-slate-200 bg-white shadow-panel transition duration-300 ease-out hover:-translate-y-1 hover:shadow-[0_35px_120px_rgba(15,23,42,0.12)]">
+        <div class="absolute -right-20 top-0 h-40 w-40 rounded-full bg-cyan-200/80 blur-3xl"></div>
+        <div class="p-8 md:p-10 lg:p-12">
+          <div class="mb-8">
+            <p class="text-sm font-semibold uppercase tracking-[0.24em] text-sky-650">New account</p>
+            <h2 class="mt-4 text-3xl font-semibold text-slate-950">Create your Aqua profile</h2>
+            <p class="mt-3 text-sm text-slate-600">Easy signup with everything you need to start tracking water intake.</p>
+          </div>
+          <form class="space-y-5" action="#" method="POST">
+            <label class="block text-sm font-medium text-slate-700">
+              Full name
+              <input type="text" required placeholder="Jane Doe" class="mt-3 w-full rounded-3xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 outline-none transition focus:border-sky-500 focus:ring-4 focus:ring-sky-100" />
+            </label>
+            <label class="block text-sm font-medium text-slate-700">
+              Email address
+              <input type="email" required placeholder="you@example.com" class="mt-3 w-full rounded-3xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 outline-none transition focus:border-sky-500 focus:ring-4 focus:ring-sky-100" />
+            </label>
+            <label class="block text-sm font-medium text-slate-700">
+              Password
+              <input type="password" required placeholder="Create a password" class="mt-3 w-full rounded-3xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 outline-none transition focus:border-sky-500 focus:ring-4 focus:ring-sky-100" />
+            </label>
+            <button type="submit" class="w-full rounded-3xl bg-sky-600 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-sky-500/20 transition hover:bg-sky-700">Create account</button>
+          </form>
+          <div class="mt-7 border-t border-slate-200 pt-6 text-center text-sm text-slate-500">Or sign up with</div>
+          <div class="mt-5 grid gap-3 sm:grid-cols-2">
+            <button class="inline-flex items-center justify-center gap-2 rounded-3xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-700 transition duration-300 hover:border-sky-300 hover:bg-slate-50 hover:text-slate-900">Google</button>
+            <button class="inline-flex items-center justify-center gap-2 rounded-3xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-700 transition duration-300 hover:border-sky-300 hover:bg-slate-50 hover:text-slate-900">GitHub</button>
+          </div>
+          <p class="mt-6 text-center text-sm text-slate-600">Already have an account? <a href="login.html" class="font-semibold text-sky-600 hover:text-sky-700">Sign in now</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>
